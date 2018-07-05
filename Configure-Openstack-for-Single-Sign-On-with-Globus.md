@@ -10,6 +10,24 @@
 * [Globus Auth API Documentation](https://docs.globus.org/api/auth/)
 
 ## Configure Horizon 
+1. Add the following lines to `/etc/openstack-dashboard/local_settings`:
+   ```
+   WEBSSO_ENABLED = True
+   
+   WEBSSO_CHOICES = (
+       ("credentials", _("Keystone Credentials")),
+       ("globus", _("Globus Auth")),
+   )
+   
+   WEBSSO_IDP_MAPPING = {
+       "credentials": ("credentials", "password"),
+       "globus": ("globus", "openidc"),
+   }
+   ``` 
+2. Restart Horizon for change to take affect:
+   ```
+   systemctl restart httpd
+   ```
 
 ## Configure Keystone
 
