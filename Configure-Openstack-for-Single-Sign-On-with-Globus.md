@@ -1,6 +1,6 @@
-# Register Globus Auth Client
+## Register Globus Auth Client
 
-# Configure Horizon 
+## Configure Horizon 
 
-# Configure Keystone
+## Configure Keystone
 
