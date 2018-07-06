@@ -74,5 +74,11 @@
    ```
    systemctl restart httpd
    ```
+1. Finish setting up federated login:
+   ```
+   openstack identity provider create --remote-id https://auth.globus.org --domain globus globus
+   openstack mapping create --rules <mapping file> aristotle-mapping
+   openstack federation protocol create --identity-provider globus --mapping aristotle-mapping openidc
+   ```
 
 
