@@ -60,3 +60,19 @@
        Require valid-user
    </LocationMatch>
    ```
+1. Insert the following lines in `/etc/keystone/keystone.conf`:
+   ```
+   methods = password,token,openidc
+   openidc=keystone.auth.plugins.mapped.Mapped
+   
+   [federation]
+   remote_id_attribute = HTTP_OIDC_ISS
+   federated_domain_name = globus
+   trusted_dashboard=https://<cloud controller public host name>/dashboard/auth/websso/
+   ```
+1. Restart Keystone for changes to take affect.
+   ```
+   systemctl restart httpd
+   ```
+
+
