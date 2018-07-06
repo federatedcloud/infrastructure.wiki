@@ -40,23 +40,23 @@
 1. Insert the following lines in `/etc/httpd/conf.d/10-keystone_wsgi_main.conf`:
    ```
    LoadModule auth_openidc_module modules/mod_auth_openidc.so
-  OIDCClaimPrefix "OIDC-"
-  OIDCResponseType "code"
-  OIDCScope "openid email profile"
-  OIDCProviderMetadataURL "https://auth.globus.org/.well-known/openid-configuration"
-  OIDCClientID "<Globus Auth Client ID>"
-  OIDCClientSecret "<Globus Auth Client Secret>"
-  OIDCCryptoPassphrase "<random string>"
-
-  OIDCRedirectURI "https://<cloud controller public host name>:5000/v3/OS-FEDERATION/identity_providers/globus/protocols/openidc/auth/redirect"
-  <LocationMatch /v3/OS-FEDERATION/identity_providers/.*?/protocols/openidc/auth>
-      AuthType "openid-connect"
-      Require valid-user
-  </LocationMatch>
-
-  OIDCRedirectURI "https://<cloud controller public host name>:5000/v3/auth/OS-FEDERATION/identity_providers/globus/protocols/openidc/websso/redirect"
-  <LocationMatch /v3/auth/OS-FEDERATION/identity_providers/.*?/protocols/openidc/websso>
-      AuthType "openid-connect"
-      Require valid-user
-  </LocationMatch>
+   OIDCClaimPrefix "OIDC-"
+   OIDCResponseType "code"
+   OIDCScope "openid email profile"
+   OIDCProviderMetadataURL "https://auth.globus.org/.well-known/openid-configuration"
+   OIDCClientID "<Globus Auth Client ID>"
+   OIDCClientSecret "<Globus Auth Client Secret>"
+   OIDCCryptoPassphrase "<random string>"
+   
+   OIDCRedirectURI "https://<cloud controller public host name>:5000/v3/OS-FEDERATION/identity_providers/globus/protocols/openidc/auth/redirect"
+   <LocationMatch /v3/OS-FEDERATION/identity_providers/.*?/protocols/openidc/auth>
+       AuthType "openid-connect"
+       Require valid-user
+   </LocationMatch>
+   
+   OIDCRedirectURI "https://<cloud controller public host name>:5000/v3/auth/OS-FEDERATION/identity_providers/globus/protocols/openidc/websso/redirect"
+   <LocationMatch /v3/auth/OS-FEDERATION/identity_providers/.*?/protocols/openidc/websso>
+       AuthType "openid-connect"
+       Require valid-user
+   </LocationMatch>
    ```
