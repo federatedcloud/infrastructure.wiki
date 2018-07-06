@@ -85,11 +85,11 @@
    [
       {
          "local": [
-	    {
+            {
                "user": {
                   "name": "{0}",
                   "domain": {
-                      "name": "globus"
+                     "name": "globus"
                   }
                 },
                "group": {
@@ -100,10 +100,10 @@
                }
             }
          ],
-	 "remote": [
+         "remote": [
             {
                "type": "OIDC-email"
-	    },
+            },
             {
                "type": "OIDC-sub",
                "any_one_of": [
