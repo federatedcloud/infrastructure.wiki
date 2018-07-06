@@ -80,5 +80,41 @@
    openstack mapping create --rules <mapping file> aristotle-mapping
    openstack federation protocol create --identity-provider globus --mapping aristotle-mapping openidc
    ```
-
+   Here's a sample mapping file:
+   ```
+   [
+      {
+         "local": [
+	    {
+               "user": {
+                  "name": "{0}",
+                  "domain": {
+                      "name": "globus"
+                  }
+                },
+               "group": {
+                  "name": "<aristotle project>",
+                  "domain": {
+                      "name": "<aristotle project domain>"
+                  }
+               }
+            }
+         ],
+	 "remote": [
+            {
+               "type": "OIDC-email"
+	    },
+            {
+               "type": "OIDC-sub",
+               "any_one_of": [
+                    "<globus sub of user 1>",
+                    "<globus sub of user 2>",
+                    :
+                    :
+               ] 
+            }
+         ]
+      }
+   ]
+   ```
 
