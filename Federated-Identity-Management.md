@@ -23,8 +23,8 @@ This option takes the Aristotle user account info from the Aristotle portal and 
 
 The additional complexities over Option 2 enable:
 
-1. Local Active Directory/LDAP can manage non-local users from the Aristotle Federation, and
-1. If the Local Active Directory/LDAP has the required Globus subs, all (local and federation) users can use Globus Auth to log in.
+1. Local Active Directory/LDAP can manage non-local users from the Aristotle Federation,
+1. If the Local Active Directory/LDAP has the required Globus subs, all (local and federation) users can use Globus Auth to log in, and
 1. Users can access all their local and Aristotle projects in Horizon, regardless which authenticate mechanism (LDAP or Globus) is used.
 
 ![Integrate with Backend Directory](https://github.com/federatedcloud/infrastructure/blob/master/wiki/diagrams/Federated%20Login%20Backend%20Directory%20Integration.jpg)
