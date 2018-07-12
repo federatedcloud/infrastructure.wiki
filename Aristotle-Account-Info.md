@@ -8,7 +8,7 @@ An JSON array of users:
         "sub": "<globus sub>",
         "email": "<email address>", 
         "name": "<name>",
-        "projects": ["<Aristotle Project 1>", "<Aristotle Project 2",....]
+        "projects": ["<Aristotle Project 1>", "<Aristotle Project 2>",....]
     },
 ]
 ```
