@@ -16,7 +16,6 @@ To enable users from Aristotle federation to access the cloud, we need to:
 Follow instructions on the [Configure Openstack for Single Sign On with Globus](https://github.com/federatedcloud/infrastructure/wiki/Configure-Openstack-for-Single-Sign-On-with-Globus) page to configure Horizon to accept web single sign with Globus Auth.
 
 ## Access Management
-There are 2 options for enabling Aristotle 
 
 ## Option 1: Integrate with Backend Directory
 
