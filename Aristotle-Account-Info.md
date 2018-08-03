@@ -4,7 +4,7 @@ An JSON array of users consists of
 
 1. User identity info from Globus, 
     1. via [https://auth.globus.org/v2/api/identities?ids=globus_sub](https://auth.globus.org/v2/api/identities?ids=globus_sub) or 
-    1. `get_identities()` call in [`globus_sdk.AuthClient` class](http://globus-sdk-python.readthedocs.io/en/stable/clients/auth/).
+    1. `get_identities()` call in [`globus_sdk.AuthClient` class](http://globus-sdk-python.readthedocs.io/en/stable/clients/auth/) using [Globus SDK](http://globus-sdk-python.readthedocs.io/en/stable/installation/).
 1. Array of Aristotle projects to which the user belongs:
 
 ```
