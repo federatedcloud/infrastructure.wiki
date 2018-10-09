@@ -41,4 +41,6 @@ For example,
 
 # Transport Mechanism
 
-TBD
+* URL: https://federatedcloud.org/dashboard/GlobusList.php 
+
+Access is locked down by IP address.
