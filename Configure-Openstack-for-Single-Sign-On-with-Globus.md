@@ -1,5 +1,5 @@
 ## Register Globus Auth Client
-1. Go to https://developer.globus.org. Click on "Register your app with Globus".
+1. Go to https://developers.globus.org. Click on "Register your app with Globus".
 1. Add a new project and app using the following parameters:
     * Scopes: "openid email profile"
     * Redirects: `https://<cloud controller public host name>:<keystone port>/v3/auth/OS-FEDERATION/identity_providers/globus/protocols/openidc/websso/redirect`
