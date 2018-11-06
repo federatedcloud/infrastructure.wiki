@@ -1,0 +1,1 @@
+This document describes using [Globus Amazon Web Services S3 Connector](https://docs.globus.org/premium-storage-connectors/aws-s3/) to provide access to Openstack object storage via a Globus endpoint. 
