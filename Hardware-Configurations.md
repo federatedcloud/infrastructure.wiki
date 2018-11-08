@@ -29,13 +29,13 @@ For good block storage (volumes, images, VM boot volumes) performance, each OSD 
 
 ### Sample OSD Node Configuration
 The Ceph cluster at Cornell University Center for Advanced Computing has 12 of the following OSD nodes:
-Dell PowerEdge R730 Server
-* Dual Intel Xeon E5-2630 v3 CPUs (16 cores/32 threads total)
-* 128 GB RAM
-* 2 mirrored SAS drives for server OS.
-* 12 OSDs: Each OSD is hosted on a 8 TB 7200 RPM SAS drive.
-* 2 200 GB SATA SSDs. Each SSD hosts 6 OSD write journals.
-* 2 10 Gb/s NICs: 1 on motherboard; 1 on PCI card.
+* Dell PowerEdge R730 Server
+   * Dual Intel Xeon E5-2630 v3 CPUs (16 cores/32 threads total)
+   * 128 GB RAM
+   * 2 mirrored SAS drives for server OS.
+   * 12 OSDs: Each OSD is hosted on a 8 TB 7200 RPM SAS drive.
+   * 2 200 GB SATA SSDs. Each SSD hosts 6 OSD write journals.
+   * 2 10 Gb/s NICs: 1 on motherboard; 1 on PCI card.
 
 ## RADOS Gateway
 For maximum bandwidth, the server should have many CPU cores/threads as possible. For high availability, install multiple RADOS Gateway servers behind a load balancer. Swift/S3 API are RESTful.
