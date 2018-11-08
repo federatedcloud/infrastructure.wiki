@@ -33,7 +33,7 @@ Dell PowerEdge R730 Server
 * Dual Intel Xeon E5-2630 v3 CPUs (16 cores/32 threads total)
 * 128 GB RAM
 * 2 mirrored SAS drives for server OS.
-* 12 OSDs. Each OSD is hosted on a 8 TB 7200 RPM SAS drive.
+* 12 OSDs: Each OSD is hosted on a 8 TB 7200 RPM SAS drive.
 * 2 200 GB SATA SSDs. Each SSD hosts 6 OSD write journals.
 
 ## RADOS Gateway
