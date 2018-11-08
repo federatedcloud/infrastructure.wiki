@@ -20,12 +20,21 @@ A minimum of 3 monitors on their own physical servers per cluster is needed. If 
 A minimum of 3 OSD nodes is required for high availability and fault tolerance. Objects are distributed across OSDs according to CRUSH rules. More OSD nodes means more bandwidth to data and fault tolerance.
 
 For good block storage (volumes, images, VM boot volumes) performance, each OSD node should have at least:
-* 1 GHz of hyperthreaded core per OSD
+* 1 GHz of hyperthreaded CPU core per OSD 
 * 1 GB of RAM per raw TB hosted.
 * 2 10 Gb/s NICs on separate PCI cards: 1 NIC on the public network for client-facing traffic; 1 NIC on the cluster network (replication and recovery operations) 
 * (optional) SSD for hosting OSD write journals:
    * SATA SSD: 6 OSD write journals/SSD.
    * NVMe SSD: 12 OSD write journals/SSD.
+
+### Sample OSD Node Configuration
+The Ceph cluster at Cornell University Center for Advanced Computing has 12 of the following OSD nodes:
+Dell PowerEdge R730 Server
+* Dual Intel Xeon E5-2630 v3 CPUs (16 cores/32 threads total)
+* 128 GB RAM
+* 2 mirrored SAS drives for server OS.
+* 12 OSDs. Each OSD is hosted on a 8 TB 7200 RPM SAS drive.
+* 2 200 GB SATA SSDs. Each SSD hosts 6 OSD write journals.
 
 ## RADOS Gateway
 For maximum bandwidth, the server should have many CPU cores/threads as possible. For high availability, install multiple RADOS Gateway servers behind a load balancer. Swift/S3 API are RESTful.
