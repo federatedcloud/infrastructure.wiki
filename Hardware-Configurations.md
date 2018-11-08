@@ -1,0 +1,31 @@
+# Openstack
+
+## Controller Cluster
+
+## Compute
+
+# Ceph
+A Ceph cluster provides storage for:
+* volumes,
+* images,
+* boot volumes for VMs, and
+* object storage.
+
+## Monitors
+A minimum of 3 monitors on their own physical servers per cluster is needed. If the cluster has more than 400 OSDs, use 5 monitors. The monitors need to establish a quorum to update maps. Each monitor node should have:
+* 2 GB of RAM
+* SSD or fast SAS drives in RAID5.
+
+## OSD Nodes
+A minimum of 3 OSD nodes is required for high availability and fault tolerance. Objects are distributed across OSDs according to CRUSH rules. More OSD nodes means more bandwidth to data and fault tolerance.
+
+For good block storage (volumes, images, VM boot volumes) performance, each OSD node should have at least:
+* 1 GHz of hyperthreaded core per OSD
+* 1 GB of RAM per raw TB hosted.
+* 2 10 Gb/s NICs on separate PCI cards: 1 NIC on the public network for client-facing traffic; 1 NIC on the cluster network (replication and recovery operations) 
+* (optional) SSD for hosting OSD write journals:
+   * SATA SSD: 6 OSD write journals/SSD.
+   * NVMe SSD: 12 OSD write journals/SSD.
+
+## RADOS Gateway
+For maximum bandwidth, the server should have many CPU cores/threads as possible. For high availability, install multiple RADOS Gateway servers behind a load balancer. Swift/S3 API are RESTful.
