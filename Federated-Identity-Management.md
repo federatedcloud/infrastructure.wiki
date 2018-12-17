@@ -3,7 +3,7 @@ This diagram depicts how local users outside the Aristotle federation can log in
 
 ![Non-Federated User Login](https://github.com/federatedcloud/infrastructure/blob/master/wiki/diagrams/Local%20User%20Login.jpg)
 
-See the `Integrate Idendity back end with LDAP` section of [this page](https://docs.openstack.org/keystone/pike/admin/identity-integrate-with-ldap.html) for instructions for setting up an LDAP-integrated domain in Openstack.
+See the `Integrate Identity back end with LDAP` section of [this page](https://docs.openstack.org/keystone/pike/admin/identity-integrate-with-ldap.html) for instructions for setting up an LDAP-integrated domain in Openstack.
 
 # Federated Login
 
