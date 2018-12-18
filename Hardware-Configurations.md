@@ -3,6 +3,9 @@
 ## Controller Cluster
 
 ## Compute
+Compute nodes run the cloud instances so hardware configurations depend on the specs of the instance flavors and CPU/RAM oversubscription ratios.
+
+Each compute node needs two ethernet interfaces: one for internal/management network and one for provider network.
 
 # Ceph
 A Ceph cluster provides storage for:
