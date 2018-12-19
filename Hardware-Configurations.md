@@ -1,11 +1,14 @@
 # Openstack
 
 ## Controller Cluster
+For high availability, a 3 controller node cluster is recommended. All Openstack components except for nova compute run on all 3 nodes of the controller cluster. Cinder (volume) runs in A/P mode whereas all other components run in A/A mode. 
+
+Each controller node needs two ethernet interfaces: one for internal/management network and one for public/provider network. It also needs enough disk space for Horizon to save uploaded images temporarily before they are uploaded to Glance.
 
 ## Compute
 Compute nodes run the cloud instances so hardware configurations depend on the specs of the instance flavors and CPU/RAM oversubscription ratios.
 
-Each compute node needs two ethernet interfaces: one for internal/management network and one for provider network.
+Each compute node needs two ethernet interfaces: one for internal/management network and one for public/provider network.
 
 # Ceph
 A Ceph cluster provides storage for:
