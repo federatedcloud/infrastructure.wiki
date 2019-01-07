@@ -63,6 +63,7 @@
    ```
 1. Insert the following lines in `/etc/keystone/keystone.conf`:
    ```
+   [auth]
    methods = password,token,openidc
    openidc=keystone.auth.plugins.mapped.Mapped
    
