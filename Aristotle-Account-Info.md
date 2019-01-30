@@ -41,6 +41,6 @@ For example,
 
 # Transport Mechanism
 
-* URL: https://federatedcloud.org/dashboard/GlobusList.php 
+* URL: https://federatedcloud.org/dashboard/GlobusListJSON.php 
 
 Access is locked down by IP address.
