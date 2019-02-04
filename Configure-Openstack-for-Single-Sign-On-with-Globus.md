@@ -76,47 +76,11 @@
    ```
    systemctl restart httpd
    ```
-1. Finish setting up federated login:
+1. Create `globus` identity provider: 
    ```
    openstack identity provider create --remote-id https://auth.globus.org --domain globus globus
-   openstack mapping create --rules <mapping file> aristotle-mapping
-   openstack federation protocol create --identity-provider globus --mapping aristotle-mapping openidc
    ```
-   Here's a sample mapping file:
-   ```
-   [
-      {
-         "local": [
-            {
-               "user": {
-                  "name": "{0}",
-                  "domain": {
-                     "name": "globus"
-                  }
-                },
-               "group": {
-                  "name": "<aristotle project>",
-                  "domain": {
-                      "name": "<aristotle project domain>"
-                  }
-               }
-            }
-         ],
-         "remote": [
-            {
-               "type": "OIDC-email"
-            },
-            {
-               "type": "OIDC-sub",
-               "any_one_of": [
-                    "<globus sub of user 1>",
-                    "<globus sub of user 2>",
-                    :
-                    :
-               ] 
-            }
-         ]
-      }
-   ]
-   ```
-
+1. Use this [generate_mapping_from_portal.py](https://github.com/federatedcloud/infrastructure/raw/master/puppet/cornell/modules/aristotle_user_account/templates/generate_mapping_from_portal.py.epp) script to generate the mapping file from Aristotle user accounts published by the Aristotle portal. 
+   * Substitute the appropriate `aristotle_domain` and `aristotle_mapping_name`.
+   * Note: you will need to email [help@federatedcloud.org](mailto:help@federatedcloud.org) with your IP address to request access to Aristotle user accounts. 
+1. Set up a cron job to run [generate_mapping_from_portal.py](https://github.com/federatedcloud/infrastructure/raw/master/puppet/cornell/modules/aristotle_user_account/templates/generate_mapping_from_portal.py.epp) periodically to update the mapping file. Use the [`aristotle_user_accounts` puppet module](https://github.com/federatedcloud/infrastructure/tree/master/puppet/cornell/modules/aristotle_user_account) as a guide.
