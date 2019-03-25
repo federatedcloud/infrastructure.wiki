@@ -14,7 +14,7 @@ Note: These instructions are written for CentOS 7.
   ```
 * Install the code in `usage` directory of the repository on the host.
 
-* Copy and modify apache configuration file `usage/example_2site.conf` in `/etc/httpd/conf.d` on your host.
+* Copy and modify apache configuration file `usage/example_2site.conf` to `/etc/httpd/conf.d` on your host.
 
 * Update `usage/openrc.json` with cloud admin credentials.
 
