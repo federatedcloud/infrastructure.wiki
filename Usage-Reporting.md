@@ -1,4 +1,4 @@
-On the host running the usage reporting URL:
+Note: These instructions are written for CentOS 7.
 
 * Install `epel-release`, `apache`, `mod_ssl`, `mod_wsgi`:
   ```
