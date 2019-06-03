@@ -1,6 +1,6 @@
 Openstack CLI client does not support Globus Single Sign On. To access your account on a federated cloud site:
 
-1. Request the admin of the cloud site to set a temporary password on your account. 
+1. [Request the admin of the cloud site](mailto:help@federatedcloud.org) to set a temporary password on your account. Please specify the cloud site in your request.
 
 1. Log into the web console for the cloud using Globus Single Sign On.
 
