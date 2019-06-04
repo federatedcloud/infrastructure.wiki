@@ -2,6 +2,8 @@
 
 When a user requests access via Openstack CLI client,
 
+1. Find the IDs of the user and each project to which the user wish to access using Openstack CLI.
+
 1. Set a temporary password for the user. `<user id>` is the ID of the Openstack user:
     ```
     openstack user set --password <temporary password> <user ID>
