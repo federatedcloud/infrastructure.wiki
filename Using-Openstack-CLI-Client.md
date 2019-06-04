@@ -1,3 +1,19 @@
+<h1>Admin Documentation</h1>
+
+When a user requests access via Openstack CLI client,
+
+1. Set a temporary password for the user. `<user id>` is the ID of the Openstack user:
+    ```
+    openstack user set --password <temporary password> <user ID>
+    ```
+1. Email the temporary password to the user.
+1. Make the user a member of the project. `<user id>` is the ID of the Openstack user. `<project id>` is the ID of the Openstack project.
+    ```
+    openstack role add --user <user ID> --project <project ID> _member_
+    ```
+
+<h1>User Documentation</h1>
+
 Openstack CLI client does not support Globus Single Sign On. To access your account on a federated cloud site:
 
 1. [Request the admin of the cloud site](mailto:help@federatedcloud.org) to set a temporary password on your account. Please specify the cloud site in your request.
