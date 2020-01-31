@@ -1,5 +1,5 @@
 # Openstack
-* [Hardware Configurations](https://github.com/federatedcloud/infrastructure/wiki/Hardware-Configurations)
+* [Installing Openstack for Federation with Aristotle](https://github.com/federatedcloud/infrastructure/wiki/Installing-OpenStack-for-Federation-with-Aristotle)
 * [Federated Identity Management](https://github.com/federatedcloud/infrastructure/wiki/Federated-Identity-Management)
    * [Single Sign On with Globus](https://github.com/federatedcloud/infrastructure/wiki/Configure-Openstack-for-Single-Sign-On-with-Globus)
    * [Using Openstack CLI client](https://github.com/federatedcloud/infrastructure/wiki/Using-Openstack-CLI-Client)
